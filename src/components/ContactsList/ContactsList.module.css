@@ -1,0 +1,30 @@
+.count {
+  margin-bottom: 25px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  background-color: #808080;
+  color: #ffffff;
+  text-align: center;
+}
+
+.loading {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.error {
+  color: #ff0000;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

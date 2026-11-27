@@ -1,0 +1,1 @@
+export const API_URL = "https://6aeeec3db9925b27ce168238.mockapi.io/contacts"
